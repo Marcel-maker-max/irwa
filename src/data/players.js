@@ -1,0 +1,32 @@
+export const players = [
+  {
+    id: 'player_001',
+    name: 'Lionel Messi',
+    position: 'Forward',
+    club: 'Inter Miami',
+    rating: 93,
+    age: 36,
+    nationality: 'Argentina',
+    marketValue: '50M',
+  },
+  {
+    id: 'player_002',
+    name: 'Kylian Mbappé',
+    position: 'Forward',
+    club: 'Real Madrid',
+    rating: 91,
+    age: 25,
+    nationality: 'France',
+    marketValue: '180M',
+  },
+  {
+    id: 'player_003',
+    name: 'Vinícius Júnior',
+    position: 'Winger',
+    club: 'Real Madrid',
+    rating: 88,
+    age: 23,
+    nationality: 'Brazil',
+    marketValue: '120M',
+  },
+];
